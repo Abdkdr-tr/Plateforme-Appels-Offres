@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="utf-8"/>
+	<title>Offre</title>
+	<link rel="stylesheet" href="../css/style.css"/>
+</head>
+<body>
+	<div id="nav">
+		<div><strong>Site d'appels d'offres</strong></div>
+		<div>
+			<a href="accueil.html">Accueil</a>
+			<a href="mes_offres.html" id="lien-mes-offres" style="display:none;">Mes offres</a>
+			<a href="connexion.html" id="lien-connexion">Se connecter</a>
+			<button id="nav-deconnexion" style="display:none;">Se déconnecter</button>
+		</div>
+	</div>
+
+	<div id="conteneur" style="max-width: 500px;">
+		<h1 id="titre-page">Nouvelle offre</h1>
+
+		<div class="carte">
+			<p id="erreur" class="message-erreur" style="display:none;"></p>
+
+			<form id="form-appel">
+				<div class="champ">
+					<label>Titre</label>
+					<input id="titre" required/>
+				</div>
+				<div class="champ">
+					<label>Description (compétences demandées)</label>
+					<textarea id="description" rows="4"></textarea>
+				</div>
+				<div class="champ">
+					<label>Lieu</label>
+					<input id="lieu"/>
+				</div>
+				<div class="champ">
+					<label>Budget (€)</label>
+					<input id="budget" type="number"/>
+				</div>
+				<div class="champ" id="champ-statut">
+					<label>Statut</label>
+					<select id="statut">
+						<option value="brouillon">Brouillon</option>
+						<option value="publie">Publiée</option>
+						<option value="cloture">Clôturée</option>
+					</select>
+				</div>
+				<button type="submit" class="bouton">Enregistrer</button>
+				<a href="mes_offres.html" class="bouton bouton-secondaire">Annuler</a>
+			</form>
+		</div>
+	</div>
+
+	<script type="module" src="../js/formulaire.js"></script>
+</body>
+</html>

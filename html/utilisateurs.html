@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="utf-8"/>
+	<title>Utilisateurs</title>
+	<link rel="stylesheet" href="../css/style.css"/>
+</head>
+<body>
+	<div id="nav">
+		<div><strong>Site d'appels d'offres</strong></div>
+		<div>
+			<a href="accueil.html">Accueil</a>
+			<a href="utilisateurs.html" id="lien-utilisateurs">Utilisateurs</a>
+			<a href="connexion.html" id="lien-connexion">Se connecter</a>
+			<button id="nav-deconnexion" style="display:none;">Se déconnecter</button>
+		</div>
+	</div>
+
+	<div id="conteneur">
+		<h1>Utilisateurs</h1>
+
+		<div class="carte">
+			<h3>Créer un utilisateur</h3>
+			<p id="erreur" class="message-erreur" style="display:none;"></p>
+			<form id="form-utilisateur">
+				<div class="champ"><label>Nom</label><input id="nom" required/></div>
+				<div class="champ"><label>Prénom</label><input id="prenom"/></div>
+				<div class="champ"><label>Entreprise</label><input id="entreprise"/></div>
+				<div class="champ"><label>Email</label><input id="email" type="email" required/></div>
+				<div class="champ"><label>Mot de passe</label><input id="mdp" type="mdp" required/></div>
+				<div class="champ">
+					<label>Rôle</label>
+					<select id="role">
+						<option value="btp">Candidat (btp)</option>
+						<option value="architecte">Architecte</option>
+						<option value="entreprise">Entreprise</option>
+						<option value="admin">Administrateur</option>
+					</select>
+				</div>
+				<button type="submit" class="bouton">Créer</button>
+			</form>
+		</div>
+
+		<table>
+			<thead><tr><th>Nom</th><th>Prénom</th><th>Email</th><th>Mot de Passe</th><th>Rôle</th><th>Entreprise</th><th>Actions</th></tr></thead>
+			<tbody id="corps-tableau"></tbody>
+		</table>
+	</div>
+
+	<script type="module" src="../js/utilisateurs.js"></script>
+</body>
+</html>

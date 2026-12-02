@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="utf-8"/>
+	<title>Candidats</title>
+	<link rel="stylesheet" href="../css/style.css"/>
+</head>
+<body>
+	<div id="nav">
+		<div><strong>Site d'appels d'offres</strong></div>
+		<div>
+			<a href="accueil.html">Accueil</a>
+			<a href="mes_offres.html" id="lien-mes-offres" style="display:none;">Mes offres</a>
+			<a href="connexion.html" id="lien-connexion">Se connecter</a>
+			<button id="nav-deconnexion" style="display:none;">Se déconnecter</button>
+		</div>
+	</div>
+
+	<div id="conteneur">
+		<a href="mes_offres.html">&larr; Retour à mes offres</a>
+		<h1>Candidats pour cette offre</h1>
+		<p style="color:#666; font-size:14px;">Note sur 100 : prix 40% — délai 30% — solidité 30%</p>
+
+		<p id="aucun" style="display:none;">Aucune candidature pour le moment.</p>
+
+		<!-- <button class="bouton bouton-danger bouton-petit" data-statut="tout refusee" style="display:none;">Refuser</button> -->
+		<table id="tableau" style="display:none;">
+			<thead>
+				<tr><th>Rang</th><th>Candidat</th><th>Réponse</th><th>Prix</th><th>Délai</th><th>Note</th><th>Actions</th></tr>
+			</thead>
+			<tbody id="corps-tableau"></tbody>
+		</table>
+	</div>
+
+	<script type="module" src="../js/comparaison_IA.js"></script>
+</body>
+</html>

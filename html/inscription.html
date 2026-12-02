@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="utf-8"/>
+	<title>Inscription</title>
+	<link rel="stylesheet" href="../css/style.css"/>
+</head>
+<body>
+	<div id="nav">
+		<div><strong>Site d'appels d'offres</strong></div>
+		<div>
+			<a href="accueil.html">Accueil</a>
+			<a href="offres_dispo.html">Offres</a>
+		</div>
+	</div>
+
+	<div id="conteneur" style="max-width: 350px;">
+		<h1>Créer un compte</h1>
+
+		<div class="carte">
+			<p id="erreur" class="message-erreur" style="display:none;"></p>
+
+			<form id="form-inscription">
+				<div class="champ">
+					<label>Nom</label>
+					<input id="nom" required/>
+				</div>
+				<div class="champ">
+					<label>Prénom</label>
+					<input id="prenom"/>
+				</div>
+				<div class="champ">
+					<label>Entreprise (optionnel)</label>
+					<input id="entreprise"/>
+				</div>
+				<div class="champ">
+					<label>Email</label>
+					<input id="email" type="email" required/>
+				</div>
+				<div class="champ">
+					<label>Mot de passe</label>
+					<input id="mot-de-passe" type="password" required/>
+				</div>
+				<button type="submit" class="bouton" id="bouton-inscription">Créer mon compte</button>
+			</form>
+
+			<p>Déjà un compte ? <a href="connexion.html">Se connecter</a></p>
+		</div>
+	</div>
+
+	<script type="module" src="../js/inscription.js"></script>
+</body>
+</html>

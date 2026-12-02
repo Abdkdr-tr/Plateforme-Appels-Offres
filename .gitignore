@@ -1,0 +1,7 @@
+node_modules/
+.env
+
+# Base de données locale (jamais publiée)
+*.db
+*.db-journal
+*.sqlite

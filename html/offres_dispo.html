@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="utf-8"/>
+	<title>Offres</title>
+	<link rel="stylesheet" href="../css/style.css"/>
+</head>
+<body>
+	<div id="nav">
+		<div><strong>Site d'appels d'offres</strong></div>
+		<div>
+			<a href="accueil.html">Accueil</a>
+			<a href="offres_dispo.html" id="lien-offres" style="display:none;">Offres</a>
+			<a href="mes_candidatures.html" id="lien-candidatures" style="display:none;">Mes candidatures</a>
+			<a href="connexion.html" id="lien-connexion">Se connecter</a>
+			<button id="nav-deconnexion" style="display:none;">Se déconnecter</button>
+		</div>
+	</div>
+
+	<div id="conteneur">
+		<h1>Les offres publiées</h1>
+		<p id="message-connexion" class="message-succes" style="display:none;">
+			<a href="connexion.html">Connectez-vous</a> pour candidater à une offre.
+		</p>
+		<div id="liste"></div>
+	</div>
+
+	<script type="module" src="../js/offres_dispo.js"></script>
+</body>
+</html>

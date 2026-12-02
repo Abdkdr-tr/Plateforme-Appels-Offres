@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="utf-8"/>
+	<title>Connexion</title>
+	<link rel="stylesheet" href="../css/style.css"/>
+</head>
+<body>
+	<div id="nav">
+		<div><strong>Site d'appels d'offres</strong></div>
+		<div>
+			<a href="accueil.html">Accueil</a>
+			<a href="offres_dispo.html">Offres</a>
+		</div>
+	</div>
+
+	<div id="conteneur" style="max-width: 350px;">
+		<h1>Connexion</h1>
+
+		<div class="carte">
+			<p id="erreur" class="message-erreur" style="display:none;"></p>
+
+			<form id="form-connexion">
+				<div class="champ">
+					<label>Email</label>
+					<input id="email" type="email" required/>
+				</div>
+				<div class="champ">
+					<label>Mot de passe</label>
+					<input id="mot-de-passe" type="password" required/>
+				</div>
+				<button type="submit" class="bouton" id="bouton-connexion">Se connecter</button>
+			</form>
+
+			<p>Pas encore inscrit ? <a href="inscription.html">S'inscrire</a></p>
+		</div>
+
+		<div class="carte">
+			<p><b>Compte administrateur de démonstration</b></p>
+			<p>email : admin@demo.fr</p>
+			<p>mdp: password123</p>
+		</div>
+	</div>
+
+	<script type="module" src="../js/connexion.js"></script>
+</body>
+</html>

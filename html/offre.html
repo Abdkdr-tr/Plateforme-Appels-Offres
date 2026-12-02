@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="utf-8"/>
+	<title>Détail de l'offre</title>
+	<link rel="stylesheet" href="../css/style.css"/>
+</head>
+<body>
+	<div id="nav">
+		<div><strong>Site d'appels d'offres</strong></div>
+		<div>
+			<a href="accueil.html">Accueil</a>
+			<a href="offres_dispo.html" id="lien-offres" style="display:none;">Offres</a>
+			<a href="mes_candidatures.html" id="lien-candidatures" style="display:none;">Mes candidatures</a>
+			<a href="connexion.html" id="lien-connexion">Se connecter</a>
+			<button id="nav-deconnexion" style="display:none;">Se déconnecter</button>
+		</div>
+	</div>
+
+	<div id="conteneur">
+		<a href="offres_dispo.html">&larr; Retour aux offres</a>
+
+		<div id="detail-offre"></div>
+
+		<!-- formulaire de candidature : compare les informations de l'utilisateur à celles demandées par l'entreprise -->
+		<div class="carte" id="carte-candidature" style="display:none;">
+			<h3>Candidater à cette offre</h3>
+			<p id="erreur-candidature" class="message-erreur" style="display:none;"></p>
+			<form id="form-candidature">
+				<div class="champ">
+					<label>Prix proposé (€)</label>
+					<input id="prix" type="number" required/>
+				</div>
+				<div class="champ">
+					<label>Délai proposé (jours)</label>
+					<input id="delai" type="number" required/>
+				</div>
+				<div class="champ">
+					<label>Vos compétences / message</label>
+					<textarea id="message" rows="3"></textarea>
+				</div>
+				<button type="submit" class="bouton">Envoyer ma candidature</button>
+			</form>
+		</div>
+	</div>
+
+	<script type="module" src="../js/offre.js"></script>
+</body>
+</html>
