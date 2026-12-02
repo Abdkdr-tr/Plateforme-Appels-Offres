@@ -1,6 +1,6 @@
 # Plateforme web de gestion d'appels d'offres
 
-> Projet réalisé pendant mon stage de développeur chez **Scheidt & Bachmann France** (juillet-août 2026), dans le cadre de mon BUT Informatique (IUT de Villetaneuse), à partir du cahier des charges d'un vrai projet de l'entreprise.
+> Projet réalisé au cours de mon stage de développeur chez **Scheidt & Bachmann France** (juillet-août 2026), dans le cadre de ma deuxième année de BUT en Informatique (IUT de Villetaneuse), à partir du cahier des charges d'un vrai projet de l'entreprise.
 
 Dans le bâtiment, les appels d'offres sont longs et demandent beaucoup de ressources. Cette plateforme **centralise les appels d'offres entre entreprises** : des architectes publient des offres pour le compte de leur entreprise, des sociétés du BTP y répondent, et l'entreprise **compare les candidatures** à l'aide d'une note expliquée. Elle peut ensuite retenir ou refuser chaque candidat.
 
@@ -78,4 +78,4 @@ Ce dépôt ne contient **aucune donnée réelle**. La base de données utilisée
 Au début, j'avais compris « appel d'offres » comme une offre d'emploi avec des candidats. C'est en analysant les rôles demandés (BTP, architecte, entreprise) que j'ai compris qu'il s'agissait d'une relation **entre entreprises**. Leçon : un bon code qui répond à la mauvaise question ne sert à rien. Il faut comprendre le métier de l'utilisateur avant d'écrire la première ligne.
 
 ---
-*Auteur : Kadir Cassel — BUT Informatique, IUT de Villetaneuse*
+*Auteur : Kadir Cassel - BUT Informatique, IUT de Villetaneuse*
